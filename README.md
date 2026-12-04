@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>✨ Passionate about building impactful solutions through code.<br><br>🔭 Exploring and building **Backend Development Projects**<br><br>💡 Always excited to learn new technologies and turn ideas into reality.<br><br>💻 Working with **HTML, CSS, JavaScript, Node.js, Express.js, MySQL & Socket.IO**<br><br>🌱 Strengthening my skills in **Java, Data Structures & Algorithms, and Backend Development**<br><br>🚀 Learning, building, and growing one project at a time!
+<br>✨ Passionate about building impactful solutions through code.<br>🔭 Exploring and building **Backend Development Projects**<br><br>💡 Always excited to learn new technologies and turn ideas into reality.<br><br>💻 Working with **HTML, CSS, JavaScript, Node.js, Express.js, MySQL & Socket.IO**<br><br>🌱 Strengthening my skills in **Java, Data Structures & Algorithms, and Backend Development**<br><br>🚀 Learning, building, and growing one project at a time!
 
 
 # 💻 Tech Stack:
